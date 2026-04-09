@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Fitness Tracker</string>
+    <string name="header_title">My Fitness Dashboard</string>
+    <string name="steps_label">Steps</string>
+    <string name="calories_label">Calories</string>
+    <string name="water_label">Water</string>
+    <string name="workout_label">Workout</string>
+    <string name="goal_progress_label">Today\'s Goal Progress</string>
+    <string name="update_stats_btn">Update Stats</string>
+    <string name="motivational_quote">“The only bad workout is the one that didn\'t happen.”</string>
+    <string name="update_steps_title">Update Steps</string>
+    <string name="update_steps_hint">Enter steps taken today</string>
+    <string name="update_button">Update</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="goal_reached_msg">Amazing! You\'ve reached your daily goal! 🏆</string>
+    <string name="progress_percent_format">%1$d%%</string>
+</resources>
